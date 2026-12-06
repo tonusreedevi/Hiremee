@@ -27,44 +27,86 @@ export default function Home() {
 
   return (
     <>
+      {/* Hero Banner */}
       <section className="hero">
         <div className="container hero-content">
           <div className="hero-text">
             <span className="hero-tag">
-              Opportunities for students
+              YOUR CAREER STARTS HERE
             </span>
 
             <h1>
-              Find the right part-time job.
-              <span> Build your future.</span>
+              Study. Work.
+              <span> Grow with HireMe.</span>
             </h1>
 
             <p>
-              Discover flexible job opportunities, connect with
-              recruiters, and earn while continuing your studies.
+              Your studies deserve a flexible schedule, and your
+              ambitions deserve an opportunity. Discover student-friendly
+              jobs, gain real-world experience, and earn on your own terms.
             </p>
 
             <div className="hero-actions">
               <Link to="/jobs" className="btn btn-primary">
-                Explore Jobs
+                Explore Opportunities →
               </Link>
 
               <Link to="/signup" className="btn btn-outline">
-                Get Started
+                Join HireMe
               </Link>
+            </div>
+
+            <div className="hero-highlights">
+              <div>
+                <strong>Flexible</strong>
+                <span>Work schedules</span>
+              </div>
+
+              <div>
+                <strong>Student</strong>
+                <span>Friendly jobs</span>
+              </div>
+
+              <div>
+                <strong>Real</strong>
+                <span>Work experience</span>
+              </div>
             </div>
           </div>
 
           <div className="hero-visual">
             <div className="hero-visual-card">
-              <span className="hero-visual-icon">💼</span>
-              <h3>Your next opportunity starts here.</h3>
-              <p>Flexible work. Real experience. New possibilities.</p>
+              <span className="hero-visual-icon">🚀</span>
+
+              <span className="hero-card-label">
+                YOUR NEXT CHAPTER
+              </span>
+
+              <h3>
+                Small opportunities.
+                <span> Big possibilities.</span>
+              </h3>
+
+              <p>
+                Turn your skills into experience and your ambition
+                into achievement.
+              </p>
+
+              <div className="hero-card-bottom">
+                <span>Find your opportunity</span>
+                <span>↗</span>
+              </div>
+            </div>
+
+            <div className="hero-floating-card">
+              <span>✦</span>
+              Make your move today
             </div>
           </div>
         </div>
       </section>
 
+      {/* Latest Opportunities - unchanged */}
       <section className="section">
         <div className="container">
           <div className="section-heading">
